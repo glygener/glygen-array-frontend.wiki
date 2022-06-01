@@ -7,3 +7,4 @@ This page lists which versions of software and frameworks are currently used for
 | [Node](https://nodejs.dev/) | 16.14.2 |
 | [Spring Boot](https://spring.io/projects/spring-boot) | 2.1.0 |
 | [Java](https://openjdk.java.net) | jdk 10 |
+| [Maven](https://maven.apache.org) | 3.5.4 |
